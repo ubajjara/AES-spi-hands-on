@@ -1,0 +1,262 @@
+Command: vlogan -full64 -sverilog -timescale=1ns/1ps -kdb +lint=all rtl/minisoc_aes/minisoc_aes_sub_bytes.sv \
+rtl/minisoc_aes/minisoc_aes_shift_rows.sv rtl/minisoc_aes/minisoc_aes_sbox.sv rtl/minisoc_aes/minisoc_aes_mix_columns.sv \
+rtl/minisoc_aes/minisoc_aes_key_exp.sv rtl/minisoc_aes/minisoc_aes_inv_sub_bytes.sv \
+rtl/minisoc_aes/minisoc_aes_inv_shift_rows.sv rtl/minisoc_aes/minisoc_aes_inv_sbox.sv \
+rtl/minisoc_aes/minisoc_aes_inv_mix_columns.sv rtl/minisoc_aes/minisoc_aes_dp.sv \
+rtl/minisoc_aes/minisoc_aes_add_round_key.sv rtl/minisoc_spi/minisoc_spi_slave.sv \
+rtl/minisoc_spi/minisoc_spi_regs.sv rtl/minisoc_spi/minisoc_spi.sv rtl/minisoc_pll/minisoc_pll_mock.sv \
+tb/tb_minisoc_aes_week2.sv tb/tb_minisoc_aes_week3.sv tb/tb_minisoc_aes_week4_appb.sv \
+tb/tb_minisoc_aes_week4_key_exp.sv tb/tb_minisoc_aes_week4_appc.sv tb/tb_minisoc_week5.sv \
+-l docs/reports/lint_semana_05.rpt
+                         Chronologic VCS (TM)
+       Version X-2025.06-SP2_Full64 -- Fri Dec  4 16:51:02 2026
+
+                    Copyright (c) 1991 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_sub_bytes.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_shift_rows.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_sbox.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_mix_columns.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_key_exp.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_sub_bytes.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_shift_rows.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_sbox.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_mix_columns.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_dp.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_add_round_key.sv'
+Parsing design file 'rtl/minisoc_spi/minisoc_spi_slave.sv'
+Parsing design file 'rtl/minisoc_spi/minisoc_spi_regs.sv'
+
+Lint-[NS] Null statement
+rtl/minisoc_spi/minisoc_spi_regs.sv, 131
+  Null statement is used in following verilog source.
+  Source info:             default: ;     // 0x0C, 0x0D, 0x0F (somente 
+  leitura) e enderecos nao mapeados
+
+Parsing design file 'rtl/minisoc_spi/minisoc_spi.sv'
+Parsing design file 'rtl/minisoc_pll/minisoc_pll_mock.sv'
+Parsing design file 'tb/tb_minisoc_aes_week2.sv'
+Parsing design file 'tb/tb_minisoc_aes_week3.sv'
+Parsing design file 'tb/tb_minisoc_aes_week4_appb.sv'
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_week4_appb.sv, 42
+  Null statement is used in following verilog source.
+  Source info:     #2_000_000;
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_week4_appb.sv, 59
+  Null statement is used in following verilog source.
+  Source info:     @(negedge clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_week4_appb.sv, 61
+  Null statement is used in following verilog source.
+  Source info:     @(negedge clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_week4_appb.sv, 64
+  Null statement is used in following verilog source.
+  Source info:     while (!key_ready && n < 30) begin @(negedge clk); n++; end
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_week4_appb.sv, 72
+  Null statement is used in following verilog source.
+  Source info:     @(negedge clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_week4_appb.sv, 74
+  Null statement is used in following verilog source.
+  Source info:     @(negedge clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_week4_appb.sv, 78
+  Null statement is used in following verilog source.
+  Source info:       @(negedge clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_week4_appb.sv, 89
+  Null statement is used in following verilog source.
+  Source info:     @(negedge clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_week4_appb.sv, 91
+  Null statement is used in following verilog source.
+  Source info:     @(negedge clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_week4_appb.sv, 94
+  Null statement is used in following verilog source.
+  Source info:     while (!blk_done && n < 30) begin @(negedge clk); n++; end
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_week4_appb.sv, 101
+  Null statement is used in following verilog source.
+  Source info:     repeat (3) @(negedge clk);
+
+Parsing design file 'tb/tb_minisoc_aes_week4_key_exp.sv'
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_week4_key_exp.sv, 38
+  Null statement is used in following verilog source.
+  Source info:     #2_000_000;
+
+Parsing design file 'tb/tb_minisoc_aes_week4_appc.sv'
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_week4_appc.sv, 42
+  Null statement is used in following verilog source.
+  Source info:     #2_000_000;
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_week4_appc.sv, 59
+  Null statement is used in following verilog source.
+  Source info:     @(negedge clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_week4_appc.sv, 61
+  Null statement is used in following verilog source.
+  Source info:     @(negedge clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_week4_appc.sv, 64
+  Null statement is used in following verilog source.
+  Source info:     while (!key_ready && n < 30) begin @(negedge clk); n++; end
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_week4_appc.sv, 72
+  Null statement is used in following verilog source.
+  Source info:     @(negedge clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_week4_appc.sv, 74
+  Null statement is used in following verilog source.
+  Source info:     @(negedge clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_week4_appc.sv, 78
+  Null statement is used in following verilog source.
+  Source info:       @(negedge clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_week4_appc.sv, 89
+  Null statement is used in following verilog source.
+  Source info:     @(negedge clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_week4_appc.sv, 91
+  Null statement is used in following verilog source.
+  Source info:     @(negedge clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_week4_appc.sv, 94
+  Null statement is used in following verilog source.
+  Source info:     while (!blk_done && n < 30) begin @(negedge clk); n++; end
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_aes_week4_appc.sv, 101
+  Null statement is used in following verilog source.
+  Source info:     repeat (3) @(negedge clk);
+
+Parsing design file 'tb/tb_minisoc_week5.sv'
+
+Lint-[NS] Null statement
+tb/tb_minisoc_week5.sv, 65
+  Null statement is used in following verilog source.
+  Source info:     #2_000_000;
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_week5.sv, 75
+  Null statement is used in following verilog source.
+  Source info:     #(SCLK_HALF);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_week5.sv, 78
+  Null statement is used in following verilog source.
+  Source info:       #(SCLK_HALF);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_week5.sv, 81
+  Null statement is used in following verilog source.
+  Source info:       #(SCLK_HALF);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_week5.sv, 84
+  Null statement is used in following verilog source.
+  Source info:     #(SCLK_HALF);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_week5.sv, 86
+  Null statement is used in following verilog source.
+  Source info:     #20;
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_week5.sv, 112
+  Null statement is used in following verilog source.
+  Source info:     @(posedge sys_clk); t0 = $realtime;
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_week5.sv, 113
+  Null statement is used in following verilog source.
+  Source info:     repeat (4) @(posedge sys_clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_week5.sv, 125
+  Null statement is used in following verilog source.
+  Source info:     repeat (8) @(posedge clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_week5.sv, 127
+  Null statement is used in following verilog source.
+  Source info:     repeat (8) @(posedge clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_week5.sv, 187
+  Null statement is used in following verilog source.
+  Source info:       repeat (20) @(posedge clk);
+
+CPU time: .398 seconds to compile

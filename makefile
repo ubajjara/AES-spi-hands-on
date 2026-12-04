@@ -6,16 +6,16 @@ TB_DIR      = tb
 SCRIPTS_DIR = syn
 REPORTS_DIR = $(SCRIPTS_DIR)/reports
 NETLIST_DIR = $(SCRIPTS_DIR)/netlist
-LINT_RPT = docs/reports/lint_semana_04.rpt
+LINT_RPT = docs/reports/lint_semana_05.rpt
 
 # ==========================================
 # Arquivos
 # ==========================================
-RTL_FILES = $(RTL_DIR)/*.sv
-TB_FILES  = $(TB_DIR)/*.sv
+TB_FILES = $(shell find $(TB_DIR) -name '*.sv')
+RTL_FILES = $(shell find $(RTL_DIR) -name '*.sv')
 
 # Top do testbench
-TOP = tb_minisoc_aes_week4_key_exp   # ou tb_minisoc_aes_week4_appb / tb_minisoc_aes_week4_appc
+TOP = tb_minisoc_aes_week4_appc #tb_minisoc_aes_week4_key_exp   # ou tb_minisoc_aes_week4_appb / tb_minisoc_aes_week4_appc
 
 # Pós-síntese (ajuste LIBRARY_FILE ao caminho real dos modelos Verilog do SAED32)
 #NETLIST_FILE    = $(NETLIST_DIR)/porta_and_syn.v
@@ -30,6 +30,10 @@ VLOGAN_PARAMS = -full64 \
                 -timescale=1ns/1ps \
                 -kdb \
                 +lint=all
+
+ifeq ($(DUMP),1)
+VLOGAN_PARAMS += +define+DUMP
+endif
 
 VCS_PARAMS = -full64 \
              -timescale=1ns/1ps \
