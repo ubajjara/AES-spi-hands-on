@@ -3,13 +3,14 @@ rtl/minisoc_aes/minisoc_aes_shift_rows.sv rtl/minisoc_aes/minisoc_aes_sbox.sv rt
 rtl/minisoc_aes/minisoc_aes_key_exp.sv rtl/minisoc_aes/minisoc_aes_inv_sub_bytes.sv \
 rtl/minisoc_aes/minisoc_aes_inv_shift_rows.sv rtl/minisoc_aes/minisoc_aes_inv_sbox.sv \
 rtl/minisoc_aes/minisoc_aes_inv_mix_columns.sv rtl/minisoc_aes/minisoc_aes_dp.sv \
-rtl/minisoc_aes/minisoc_aes_add_round_key.sv rtl/minisoc_spi/minisoc_spi_slave.sv \
+rtl/minisoc_aes/minisoc_aes_add_round_key.sv rtl/minisoc_aes/minisoc_aes_top.sv rtl/minisoc_spi/minisoc_spi_slave.sv \
 rtl/minisoc_spi/minisoc_spi_regs.sv rtl/minisoc_spi/minisoc_spi.sv rtl/minisoc_pll/minisoc_pll_mock.sv \
-tb/tb_minisoc_aes_week2.sv tb/tb_minisoc_aes_week3.sv tb/tb_minisoc_aes_week4_appb.sv \
-tb/tb_minisoc_aes_week4_key_exp.sv tb/tb_minisoc_aes_week4_appc.sv tb/tb_minisoc_week5.sv \
--l docs/reports/lint_semana_05.rpt
+rtl/minisoc_mem/minisoc_memory.sv tb/tb_minisoc_aes_week2.sv tb/tb_minisoc_aes_week3.sv \
+tb/tb_minisoc_aes_week4_appb.sv tb/tb_minisoc_aes_week4_key_exp.sv tb/tb_minisoc_aes_week4_appc.sv \
+tb/tb_minisoc_week5.sv tb/tb_minisoc_week6.sv -l docs/reports/lint_semana_05.rpt \
+
                          Chronologic VCS (TM)
-       Version X-2025.06-SP2_Full64 -- Fri Dec  4 16:51:02 2026
+       Version X-2025.06-SP2_Full64 -- Fri Dec 11 17:06:53 2026
 
                     Copyright (c) 1991 - 2025 Synopsys, Inc.
    This software and the associated documentation are proprietary to Synopsys,
@@ -27,6 +28,11 @@ tb/tb_minisoc_aes_week4_key_exp.sv tb/tb_minisoc_aes_week4_appc.sv tb/tb_minisoc
             Inclusivity and Diversity" (Refer to article 000036315 at
                         https://solvnetplus.synopsys.com)
 
+
+Warning-[KDB-OPTIONS] Kdb options are inconsistent.
+  Kdb options of library "DEFAULT" are inconsistent with current command.
+  Please check your kdb options while compiling the design.
+
 Parsing design file 'rtl/minisoc_aes/minisoc_aes_sub_bytes.sv'
 Parsing design file 'rtl/minisoc_aes/minisoc_aes_shift_rows.sv'
 Parsing design file 'rtl/minisoc_aes/minisoc_aes_sbox.sv'
@@ -38,17 +44,31 @@ Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_sbox.sv'
 Parsing design file 'rtl/minisoc_aes/minisoc_aes_inv_mix_columns.sv'
 Parsing design file 'rtl/minisoc_aes/minisoc_aes_dp.sv'
 Parsing design file 'rtl/minisoc_aes/minisoc_aes_add_round_key.sv'
+Parsing design file 'rtl/minisoc_aes/minisoc_aes_top.sv'
+
+Lint-[NS] Null statement
+rtl/minisoc_aes/minisoc_aes_top.sv, 144
+  Null statement is used in following verilog source.
+  Source info:         default: ;
+
+
+Lint-[NS] Null statement
+rtl/minisoc_aes/minisoc_aes_top.sv, 172
+  Null statement is used in following verilog source.
+  Source info:         default: ;
+
 Parsing design file 'rtl/minisoc_spi/minisoc_spi_slave.sv'
 Parsing design file 'rtl/minisoc_spi/minisoc_spi_regs.sv'
 
 Lint-[NS] Null statement
-rtl/minisoc_spi/minisoc_spi_regs.sv, 131
+rtl/minisoc_spi/minisoc_spi_regs.sv, 130
   Null statement is used in following verilog source.
   Source info:             default: ;     // 0x0C, 0x0D, 0x0F (somente 
   leitura) e enderecos nao mapeados
 
 Parsing design file 'rtl/minisoc_spi/minisoc_spi.sv'
 Parsing design file 'rtl/minisoc_pll/minisoc_pll_mock.sv'
+Parsing design file 'rtl/minisoc_mem/minisoc_memory.sv'
 Parsing design file 'tb/tb_minisoc_aes_week2.sv'
 Parsing design file 'tb/tb_minisoc_aes_week3.sv'
 Parsing design file 'tb/tb_minisoc_aes_week4_appb.sv'
@@ -259,4 +279,78 @@ tb/tb_minisoc_week5.sv, 187
   Null statement is used in following verilog source.
   Source info:       repeat (20) @(posedge clk);
 
-CPU time: .398 seconds to compile
+Parsing design file 'tb/tb_minisoc_week6.sv'
+
+Lint-[NS] Null statement
+tb/tb_minisoc_week6.sv, 106
+  Null statement is used in following verilog source.
+  Source info:     @(negedge clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_week6.sv, 108
+  Null statement is used in following verilog source.
+  Source info:     @(negedge clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_week6.sv, 115
+  Null statement is used in following verilog source.
+  Source info:     @(negedge clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_week6.sv, 117
+  Null statement is used in following verilog source.
+  Source info:     @(negedge clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_week6.sv, 137
+  Null statement is used in following verilog source.
+  Source info:     @(negedge clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_week6.sv, 139
+  Null statement is used in following verilog source.
+  Source info:     @(negedge clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_week6.sv, 154
+  Null statement is used in following verilog source.
+  Source info:         start = 1'b1; @(negedge clk); start = 1'b0; cycles++; 
+  n++;
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_week6.sv, 156
+  Null statement is used in following verilog source.
+  Source info:         @(negedge clk); cycles++; n++;
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_week6.sv, 172
+  Null statement is used in following verilog source.
+  Source info:     repeat (10) @(negedge clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_week6.sv, 355
+  Null statement is used in following verilog source.
+  Source info:     repeat (4) @(negedge clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_week6.sv, 357
+  Null statement is used in following verilog source.
+  Source info:     repeat (2) @(negedge clk);
+
+
+Lint-[NS] Null statement
+tb/tb_minisoc_week6.sv, 370
+  Null statement is used in following verilog source.
+  Source info:     #200_000_000;
+
+CPU time: .392 seconds to compile
